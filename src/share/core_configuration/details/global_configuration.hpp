@@ -24,7 +24,7 @@ public:
 
     helper_values_.push_back_value<bool>("check_for_updates",
                                          check_for_updates_,
-                                         true);
+                                         false);
 
     helper_values_.push_back_value<bool>("show_in_menu_bar",
                                          show_in_menu_bar_,

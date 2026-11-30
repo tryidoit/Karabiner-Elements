@@ -82,28 +82,6 @@ struct KarabinerConsoleUserServerApp: App {
 
         Button(
           action: {
-            console_user_server_check_for_updates(false)
-          },
-          label: {
-            Label(localized("menu_bar_extra.check_for_updates"), systemImage: "network")
-              .labelStyle(.titleAndIcon)
-          }
-        )
-
-        if state.menuSettings.showAdditionalMenuItems {
-          Button(
-            action: {
-              console_user_server_check_for_updates(true)
-            },
-            label: {
-              Label(localized("menu_bar_extra.check_for_beta_updates"), systemImage: "hare")
-                .labelStyle(.titleAndIcon)
-            }
-          )
-        }
-
-        Button(
-          action: {
             console_user_server_launch_event_viewer()
           },
           label: {

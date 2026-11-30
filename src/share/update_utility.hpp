@@ -7,31 +7,13 @@
 #include <string>
 
 namespace krbn {
+// Auto-update is removed in this fork.
+// These functions are kept as no-ops so existing callers compile, and nothing
+// here launches an updater or contacts any server.
 class update_utility final {
 public:
-  static void check_for_updates_in_background() {
-    launch_updater("checkForUpdatesInBackground", false);
-  }
-
-  static void check_for_updates_stable_only() {
-    launch_updater("checkForUpdatesStableOnly", true);
-  }
-
-  static void check_for_updates_with_beta_version() {
-    launch_updater("checkForUpdatesWithBetaVersion", true);
-  }
-
-private:
-  static void launch_updater(const std::string& argument,
-                             bool activates) {
-    system("/usr/bin/killall -KILL Karabiner-Updater");
-
-    pqrs::osx::workspace::open_application_by_bundle_path(
-        "/Applications/Karabiner-Elements.app/Contents/Helpers/Karabiner-Updater.app",
-        pqrs::osx::workspace::open_configuration{
-            .activates = activates,
-            .adds_to_recent_items = false,
-            .arguments = {argument}});
-  }
+  static void check_for_updates_in_background() {}
+  static void check_for_updates_stable_only() {}
+  static void check_for_updates_with_beta_version() {}
 };
 } // namespace krbn
