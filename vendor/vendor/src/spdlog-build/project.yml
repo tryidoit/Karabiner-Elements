@@ -1,5 +1,9 @@
 name: spdlog
 
+settings:
+  base:
+    PRODUCT_NAME: '$(TARGET_NAME)'
+
 targets:
   spdlog:
     settings:

@@ -1,5 +1,9 @@
 name: duktape
 
+settings:
+  base:
+    PRODUCT_NAME: '$(TARGET_NAME)'
+
 targets:
   duktape:
     settings:
