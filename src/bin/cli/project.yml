@@ -3,6 +3,7 @@ name: karabiner_cli
 settings:
   base:
     PRODUCT_NAME: '$(TARGET_NAME)'
+    SWIFT_VERSION: '6.0'
 
 targets:
   karabiner_cli:
