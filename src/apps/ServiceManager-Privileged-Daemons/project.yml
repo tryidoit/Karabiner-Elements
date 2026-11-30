@@ -1,5 +1,9 @@
 name: Karabiner-Elements Privileged Daemons v3
 
+settings:
+  base:
+    PRODUCT_NAME: '$(TARGET_NAME)'
+
 targets:
   Karabiner-Elements Privileged Daemons v3:
     settings:

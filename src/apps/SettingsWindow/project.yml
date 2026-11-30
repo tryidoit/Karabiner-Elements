@@ -1,5 +1,9 @@
 name: Karabiner-Elements
 
+settings:
+  base:
+    PRODUCT_NAME: '$(TARGET_NAME)'
+
 packages:
   CodeEditor:
     url: https://github.com/ZeeZide/CodeEditor

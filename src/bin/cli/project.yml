@@ -1,5 +1,9 @@
 name: karabiner_cli
 
+settings:
+  base:
+    PRODUCT_NAME: '$(TARGET_NAME)'
+
 targets:
   karabiner_cli:
     settings:

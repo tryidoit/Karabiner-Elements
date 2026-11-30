@@ -1,5 +1,9 @@
 name: Karabiner-Elements Non-Privileged Agents v3
 
+settings:
+  base:
+    PRODUCT_NAME: '$(TARGET_NAME)'
+
 targets:
   Karabiner-Elements Non-Privileged Agents v3:
     settings:

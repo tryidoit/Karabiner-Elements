@@ -1,5 +1,9 @@
 name: Karabiner-Core-Service
 
+settings:
+  base:
+    PRODUCT_NAME: '$(TARGET_NAME)'
+
 targets:
   Karabiner-Core-Service:
     settings:

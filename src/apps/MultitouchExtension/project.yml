@@ -1,5 +1,9 @@
 name: Karabiner-MultitouchExtension
 
+settings:
+  base:
+    PRODUCT_NAME: '$(TARGET_NAME)'
+
 packages:
   SettingsAccess:
     url: https://github.com/orchetect/SettingsAccess

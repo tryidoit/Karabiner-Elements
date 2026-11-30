@@ -1,5 +1,9 @@
 name: Karabiner-EventViewer
 
+settings:
+  base:
+    PRODUCT_NAME: '$(TARGET_NAME)'
+
 targets:
   Karabiner-EventViewer:
     settings:

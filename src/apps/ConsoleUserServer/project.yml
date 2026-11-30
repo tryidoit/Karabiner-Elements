@@ -1,5 +1,9 @@
 name: Karabiner-Console-User-Server
 
+settings:
+  base:
+    PRODUCT_NAME: '$(TARGET_NAME)'
+
 options:
   developmentLanguage: en
 
