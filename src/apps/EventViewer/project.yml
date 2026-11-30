@@ -23,7 +23,7 @@ targets:
         - ../../../vendor/Karabiner-DriverKit-VirtualHIDDevice/include
         - ../../../vendor/vendor/include
       DEAD_CODE_STRIPPING: 'YES'
-      SWIFT_VERSION: '6.0'
+      SWIFT_VERSION: '5.0'
     type: application
     platform: macOS
     deploymentTarget: 13.0
